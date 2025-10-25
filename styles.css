@@ -1,0 +1,426 @@
+:root {
+  --primary: #2ecc71;      /* Yashil asosiy rang */
+  --secondary: #27ae60;    /* Quyuqroq yashil */
+  --light: #f8f8f8;
+  --text: #333;
+  --gray: #777;
+}
+
+/* Umumiy sozlamalar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+header {
+  background: white;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: var(--primary);
+  text-decoration: none;
+}
+.logo span {
+  color: var(--secondary);
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+.nav-links li {
+  margin-left: 24px;
+}
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav-links a:hover {
+  color: var(--primary);
+}
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  padding: 140px 0 100px;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 12px;
+}
+.hero p {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto 20px;
+}
+.hero-btns {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+.btn {
+  background: var(--primary);
+  color: white;
+  padding: 10px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+  font-weight: 600;
+}
+.btn:hover {
+  background: var(--secondary);
+  transform: translateY(-2px);
+}
+.btn-outline {
+  background: transparent;
+  border: 2px solid white;
+}
+.btn-outline:hover {
+  background: white;
+  color: var(--primary);
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 0;
+}
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.section-title h2 {
+  font-size: 2rem;
+  color: var(--primary);
+  position: relative;
+}
+.section-title h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: var(--secondary);
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* KURSLAR */
+.courses-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.txt{
+  font-weight: 600;
+  
+}
+.izoh{
+  font-weight: 700;
+  text-align: center;
+  
+}
+.h{
+  border-width: 1.5px;
+  color: #777;
+  border-radius: 10px;
+}
+.i{
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: #777;
+  margin: 20px 0px;
+}
+.a{
+ text-decoration: line-through;
+ font-size: 14px;
+ color: #777;
+ text-align: center;
+
+}
+.b{
+  font-weight: 700;
+  font-size: 20px;
+  text-align: center;
+  color: #27ae60;
+}
+.c{
+  text-align: center;
+  font-weight: 650;
+  color: #2ecc71;
+  font-size: 17px;
+}
+.course-card hr{
+  color: #777;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.txt-1{
+  font-weight: 700;
+  color: #27ae60;
+}
+.course-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s;
+  text-align: left;
+}
+.course-card:hover {
+  transform: translateY(-6px);
+}
+.course-card h3{
+  color: rgb(0, 111, 20);
+}
+.course-card h2 {
+  color: var(--secondary);
+  margin-bottom: 10px;
+}
+.course-card ul {
+  list-style: none;
+  padding: 0;
+}
+.course-card li {
+  margin-bottom: 5px;
+  color: var(--gray);
+  font-size: 0.95rem;
+}
+
+/* AFZALLIKLAR */
+#benefits .benefits-content {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.benefits-img img {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 12px;
+}
+.benefits-text {
+  flex: 1;
+}
+.benefit-list {
+  list-style: disc inside;
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+
+/* O‘QITUVCHILAR */
+.teachers-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.teacher-card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.teacher-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+.teacher-info h3 {
+  color: var(--secondary);
+  margin-bottom: 6px;
+}
+.teacher-info p {
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+/* STATISTIKA */
+.stats {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 60px 0;
+}
+.stats-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+.stat-item {
+  min-width: 120px;
+}
+.stat-number {
+  font-size: 2rem;
+  font-weight: bold;
+}
+.stat-text {
+  color: #dffbe6;
+}
+
+/* NARXLAR */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.subject-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+.subject-card:hover {
+  transform: translateY(-4px);
+}
+.subject-card h4 {
+  color: var(--secondary);
+  margin-bottom: 6px;
+}
+.subject-price {
+  color: var(--primary);
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.subject-note {
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+/* TELEGRAM BUTTON */
+.telegram-section {
+  background: var(--light);
+  text-align: center;
+  padding: 50px 0;
+}
+.telegram-btn {
+  background: var(--primary);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  transition: 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.telegram-btn:hover {
+  background: var(--secondary);
+  transform: scale(1.05);
+}
+
+/* ALOQA BO‘LIMI */
+#contact .contact-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.contact-info {
+  flex: 1;
+}
+.contact-info p {
+  margin-bottom: 8px;
+  color: var(--gray);
+}
+.contact-form {
+  flex: 1;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+.contact-form button {
+  width: 100%;
+}
+
+/* FOOTER */
+footer {
+  background: var(--secondary);
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 0.95rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .menu-toggle {
+    display: block;
+    color: var(--primary);
+    cursor: pointer;
+  }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+  .nav-links.active {
+    display: flex;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .benefits-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .benefits-img img {
+    max-width: 100%;
+  }
+}
